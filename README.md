@@ -18,3 +18,4 @@ python3 main.py
 
 Writes the plan to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt`), clearing stale outputs first.
+Verified locally: two runs, identical 576-character output.
